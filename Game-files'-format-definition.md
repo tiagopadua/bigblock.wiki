@@ -1,4 +1,4 @@
-[Weapon](file_format_weapon)
+[Weapon](Weapon's file format)
 
 [Enemy](file_format_enemy)
 
