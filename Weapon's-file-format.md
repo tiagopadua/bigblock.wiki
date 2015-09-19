@@ -1,4 +1,5 @@
-`{
+```javascript
+{
    "name": "weapon_name",
    "collisionRays": [
       {
@@ -7,4 +8,4 @@
       }
    ],
    "model": <Three.js JSON model file>
-}`
+}```
