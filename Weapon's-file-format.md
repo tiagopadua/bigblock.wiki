@@ -9,4 +9,5 @@
       }
    ],
    "model": <Three.js JSON model file>
-}```
+}
+```
