@@ -1,3 +1,4 @@
+```
 {
     // Unique identifier among levels
     "id": 1,
@@ -47,3 +48,4 @@
         "normals": [0,1,0, 0,1,0]
    }]
 }
+```
